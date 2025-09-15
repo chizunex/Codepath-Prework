@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini MMORPG Client</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- UI Elements -->
+    <div id="playerCount" class="ui-element">Players: 0</div>
+
+    <!-- Chat Display Area -->
+    <div id="chatDisplay" class="chat-display">
+      <div id="chatMessages" class="chat-messages"></div>
+    </div>
+
+    <!-- Chat Input (hidden by default) -->
+    <div id="chatContainer" class="chat-container hidden">
+      <input
+        type="text"
+        id="chatInput"
+        placeholder="Press Enter to chat..."
+        maxlength="100"
+      />
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
